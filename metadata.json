@@ -1,0 +1,8 @@
+{
+  "name": "Flask REST API Provider & Client System",
+  "description": "Production-ready dual Flask system: REST API Provider with JWT, SQLite, and CRUD alongside a Flask Consumer Client with Bootstrap 5 UI and Render deployment configs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
